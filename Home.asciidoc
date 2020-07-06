@@ -3,5 +3,7 @@ Welcome to the tesla_roadster_1.x-2.x wiki!
 
 # VDS
 
-List of Error / Debugging codes and their meaning
-https://www.troublecodes.net/tesla/
+You can enable debugging by going into the Service Menu of the VDS
+
+List of Error / Debugging codes and what they mean
+https://www.troublecodes.net/tesla/[https://www.troublecodes.net/tesla/]
